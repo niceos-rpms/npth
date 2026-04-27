@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "npth",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.8-1",
+        "old": "1.8-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "npth",
+        "old": "npth"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.8",
+        "old": "1.8"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "npth-1.8.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6",
+      "exists_in_core": true,
+      "new_sha256": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6",
+      "old_lock_sha256": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6"
+    },
+    "spec_file": "npth.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "npth",
+  "run_id": "20260427T175349Z"
+}

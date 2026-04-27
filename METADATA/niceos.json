@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:gpg:npth:*:*:*:*:*:*:*:*",
+      "reason": "github gpg/npth"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:npth:npth:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "npth = 1.8"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/npth@1.8-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "07bc2194c0912148bfbdf3bb4ee9749d29c66efab03b4e7425d77b81891d9451",
+  "metadata_format": 2,
+  "package_dir": "npth",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/npth.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "npth-1.8.tar.bz2",
+        "gost12": "f253cb18edb5fdb8a978cb360e346c20f762d9441fdaa501eba22df5aa62407b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "npth-1.8.tar.bz2",
+        "remote_url": "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2",
+        "sha256": "8bd24b4f23a3065d6e5b26e98aba9ce783ea4fd781069c1b35d149694e90ca3e",
+        "size": 317739,
+        "token": "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2",
+        "wanted": "npth-1.8.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.8-1",
+    "gost12": "11e33b4389fb23c03fdabb233151141f916bd8e57ac26a2cd959578ccf41c64e",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "npth",
+    "preprocessed_sha256": "ec8e54f1cd8cfbfe35a1a961313130d5ccc19f130c84a1683116c0f377642ce2",
+    "release": "1",
+    "sha256": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6",
+    "summary": "nPth - a tiny replacement for GNU Pth",
+    "url": "https://github.com/gpg/npth",
+    "version": "1.8"
+  },
+  "upstream_hints": {
+    "github": [
+      "gpg/npth"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.gnupg.org"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gpg/npth"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "npth",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "npth"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "07bc2194c0912148bfbdf3bb4ee9749d29c66efab03b4e7425d77b81891d9451"
+        }
+      ],
+      "purl": "pkg:rpm/npth@1.8-1",
+      "type": "library",
+      "version": "1.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8bd24b4f23a3065d6e5b26e98aba9ce783ea4fd781069c1b35d149694e90ca3e"
+        }
+      ],
+      "name": "npth-1.8.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "npth-1.8.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gpg/npth"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "npth",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "npth"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "07bc2194c0912148bfbdf3bb4ee9749d29c66efab03b4e7425d77b81891d9451"
+        }
+      ],
+      "purl": "pkg:rpm/npth@1.8-1",
+      "type": "library",
+      "version": "1.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

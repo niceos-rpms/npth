@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "npth-1.8.tar.bz2",
+      "gost12": "f253cb18edb5fdb8a978cb360e346c20f762d9441fdaa501eba22df5aa62407b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "npth-1.8.tar.bz2",
+      "remote_url": "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2",
+      "sha256": "8bd24b4f23a3065d6e5b26e98aba9ce783ea4fd781069c1b35d149694e90ca3e",
+      "size": 317739,
+      "token": "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.8.tar.bz2",
+      "wanted": "npth-1.8.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "npth",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.8-1",
+    "name": "npth",
+    "release": "1",
+    "version": "1.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "npth.spec",
+    "gost12": "11e33b4389fb23c03fdabb233151141f916bd8e57ac26a2cd959578ccf41c64e",
+    "preprocessed_sha256": "ec8e54f1cd8cfbfe35a1a961313130d5ccc19f130c84a1683116c0f377642ce2",
+    "sha256": "aeb30e2321b129619bf78750ebe07f5ab575a2a842e11e494c025000e5be48d6"
+  }
+}
